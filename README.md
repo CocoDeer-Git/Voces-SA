@@ -2,6 +2,10 @@
 
 Aplicación de texto a voz (Text-to-Speech) para macOS. Utiliza las voces nativas de Apple mediante una interfaz gráfica sencilla.
 
+## Capturas de pantalla
+
+![Interfaz de Voces SA](screenshots/Voces%20SA.png)
+
 ## Características
 
 - Conversión de texto a voz.
