@@ -48,4 +48,4 @@ ChatGPT colaboró como herramienta de asistencia en programación, resolución d
 
 ## Versión
 
-1.0
+1.1
